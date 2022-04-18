@@ -14,8 +14,3 @@
 </p><p>Join our global community in more than 200 countries that experience the fast, safe, and easy way to buy cryptocurrency worldwide.</p><hr />
 <h2 style="text-align: left;"><em><strong>Disclaimer</strong></em></h2><p dir="ltr"><em>Trading crypto assets, ETFs, and commodities&nbsp;</em><i>carry a high level of risk, and may not be suitable for all investors. Before deciding to trade cryptocurrency you should carefully consider your investment objectives, level of experience, and risk appetite. The possibility exists that you could sustain a loss of some or all of your initial investment and therefore you should not invest money that you cannot afford to lose. You should be aware of all the risks associated with cryptocurrency trading, and seek advice from an independent financial advisor. Any opinions, news, research, analyses, prices, or other information contained on this website is provided as general market commentary and does not constitute investment advice. The Science Techniz will not accept liability for any loss or damage, including without limitation to, any loss of profit, which may arise directly or indirectly from the use of or reliance on such information. All opinions expressed on this site are owned by the respective writer and should never be considered as advice in any form.</i></p>
 <p></p><p></p><p></p><p></p><p></p><p></p><p></p></div>
-
-* [Whitepaper](https://www.gifatoken.com/assets/whitepaper.pdf)
-* [Privacy](https://www.gifatoken.com/privacy.php)
-* [Terms and Conditions](https://www.gifatoken.com/privacy.php)
-* [Register](https://ico.gifatoken.com/register)
