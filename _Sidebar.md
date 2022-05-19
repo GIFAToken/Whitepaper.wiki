@@ -1,1 +1,1 @@
-* * * * [How to qualify for crypto loans?](https://github.com/GIFAToken/pdf/blob/8bc76aa527788d8ef97cdc67fae6178254ca10b5/Loan%20guide.pdf)
+* [How to qualify for crypto loans?](https://github.com/GIFAToken/pdf/blob/8bc76aa527788d8ef97cdc67fae6178254ca10b5/Loan%20guide.pdf)
